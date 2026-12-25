@@ -10,7 +10,7 @@
 
 ### 🔭 我正在做的事
 
-- 🧬 **[青鹤问方 QingHe-WenFang](https://github.com/ptly1420/qinghe-wenfang)** —— 中医辨证论治领域开源大语言模型（Qwen2.5-7B-Instruct 微调，bf16 全权重）。让千年方剂与现代 LLM 对话。
+- 🧬 **[青鹤问方 QingHe-WenFang](https://github.com/ptly1420/qinghe-wenfang)** [![ModelScope](https://img.shields.io/badge/ModelScope-模型下载-624aff?style=flat-square&logoColor=white)](https://www.modelscope.cn/models/QingHeWenfang/qinghe-wenfang) —— 中医辨证论治领域开源大语言模型（Qwen2.5-7B-Instruct 微调，bf16 全权重）。让千年方剂与现代 LLM 对话，模型已上线 [ModelScope 魔搭](https://www.modelscope.cn/models/QingHeWenfang/qinghe-wenfang)，可直接下载体验。
 - 🤖 **[SmartDo 智能待办](https://github.com/ptly1420/todo_mcp)** —— AI 驱动的待办事项管理应用，支持 MCP，任务自动拆解，让 Agent 替你管理日程。
 - 🏠 **Homelab 自托管** —— Frigate 智能监控、BookLore 数字图书馆、frp 内网穿透、DDNS…… 能自己部署的绝不交给 SaaS。
 - 🕸️ **数据与自动化** —— 社交媒体爬虫、接口逆向、RDS 数据仓库、浏览器自动化，全链路折腾。
