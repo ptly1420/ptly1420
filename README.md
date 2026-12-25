@@ -56,8 +56,6 @@ motto: 上工治未病，善码重自举
   <img height="160" src="https://streak-stats.demolab.com?user=ptly1420&hide_border=true&background=0D1117&ring=39C5CF&fire=39C5CF&currStreakLabel=39C5CF&sideLabels=C9D1D9&dates=C9D1D9&currStreakNum=C9D1D9" alt="streak" />
 </p>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ptly1420&bg_color=0d1117&color=c9d1d9&line=39c5cf&point=c9d1d9&area=true&hide_border=true" alt="activity" />
-
 ### 🐍 我的贡献贪吃蛇
 
 <picture>
